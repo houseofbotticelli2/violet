@@ -193,6 +193,11 @@ body::before{ content:""; position:fixed; inset:0 0 auto; height:env(safe-area-i
 .timeline b{ display:block; font-size:1.05rem; }
 .timeline i{ font-style:normal; font-family:"Caveat",cursive; font-size:1.25rem; color:var(--hot); }
 .timeline p{ margin:4px 0 0; color:var(--muted); }
+.certs{ list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.certs li{ padding:14px 16px; border-radius:16px; border:2px solid var(--line); background:var(--bg); }
+.certs b{ display:block; line-height:1.3; }
+.certs i{ display:block; font-style:normal; color:var(--muted); font-size:.9rem; margin-top:4px; }
+@media (max-width:640px){ .certs{ grid-template-columns:1fr; } }
 .chips{ display:flex; flex-wrap:wrap; gap:10px; list-style:none; padding:0; margin:0; }
 .chips li{ padding:8px 14px; border-radius:999px; background:var(--bg); border:2px solid var(--line); font-weight:700; font-size:.92rem; }
 .chips li:nth-child(3n+1){ background:var(--pink); border-color:transparent; } .chips li:nth-child(3n+2){ background:var(--butter); border-color:transparent; } .chips li:nth-child(3n){ background:var(--mint); border-color:transparent; }
@@ -440,6 +445,9 @@ footer.site .links{ justify-content:center; margin-bottom:16px; }
       <ul class="chips"><li>Short-form video</li><li>Content creation</li><li>Health, fitness &amp; wellness content</li><li>TikTok Shop &amp; affiliate</li><li>Brand photoshoots &amp; art direction</li><li>Photography</li><li>Filming &amp; on-camera presence</li><li>Copywriting &amp; hooks</li><li>Content calendars</li><li>Canva</li><li>CapCut</li><li>Premiere Pro</li><li>Photoshop</li><li>After Effects</li><li>Influencer marketing</li></ul>
       <h2 style="margin-top:34px">Education</h2>
       <p style="margin:0"><b>Florida Atlantic University</b>, Bachelor’s in Marketing<br><span class="hand" style="font-size:1.3rem;color:var(--hot)">graduated December 2026</span></p>
+      <h2 style="margin-top:34px">Certifications</h2>
+      <ul class="certs"><li><b>Social Media Marketing: Strategy and Optimization</b><i>LinkedIn Learning · September 2026</i></li><li><b>Introduction to Content Marketing</b><i>LinkedIn Learning · September 2026</i></li><li><b>Controlling ChatGPT with Custom Instructions or API System Messages</b><i>LinkedIn Learning · September 2026</i></li><li><b>Generative AI for Digital Marketers</b><i>LinkedIn Learning · 2026</i></li></ul>
+      <ul class="links" style="margin-top:16px"><li><a href="https://www.linkedin.com/in/violetbotticelli/" target="_blank" rel="noopener">See them on LinkedIn</a></li></ul>
     </div>
   </div>
 </div>
